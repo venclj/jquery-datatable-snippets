@@ -1,0 +1,24 @@
+{
+    "contactbook": {
+        "karel_mech_233": {
+            "name": "Karel Mech",
+            "numbers_own": [100],
+            "numbers_reachable": [],
+            "description": "Něco o pánovi",
+            "division": "543",
+            "photo_link": "url..."
+        }
+    },
+    "phonebook": {
+        "numbers": {
+            "100":{ "type": "static", "place": "Umístění telefonu", "description": "Volitelný komentář", "active": true },
+            "00420123456789": {"type": "mobile", "active": true}
+        }
+    },
+    "phonetypes": {
+        "static": { "name": "pevný telefon"},
+        "mobile": { "name": "mobilní telefon"},
+        "personal_mobile": {"name": "osobní mobilní telefon"},
+        "support_phone": {"name": "linka živé popory"}
+    }
+}
